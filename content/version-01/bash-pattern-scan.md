@@ -1,152 +1,167 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "1. Bash Pattern Scan (awk)"
-group: "bash"
+title: "Bash Pattern Scan (awk)"
+group: ""
 sorts: 1
 terms: "programing"
 owner: Nabila Faadhillah Hasna
-description: "content description"
+description: "Dokumentasi materi bash awk berdasarkan page 20"
 ---
 
 ## General
 ### Penggunaan Perintah AWK
-AWK merupakan bahasa pemindaian dan pemrosesan pola yang berguna untuk mengolah file teks, mengekstraksi data, serta membuat laporan.
+awk merupakan bahasa pemindaian dan pemrosesan pola yang berguna untuk mengolah file teks, mengekstraksi data, serta membuat laporan.
 
 #### A. Penggunaan Dasar (Basic Use)
-Perintah AWK dapat digunakan untuk mengekstrak bidang atau kolom tertentu dari sebuah file maupun melakukan perhitungan. Sebagai contoh, kita dapat menggunakan file example_data.csv yang berisi data berikut:
-
+Perintah awk dapat digunakan untuk mengekstrak bidang atau kolom tertentu dari sebuah file maupun melakukan perhitungan. Sebagai contoh, kita dapat menggunakan file example_data.csv yang berisi data berikut:
+```text
 id,Created,Amount,Currency,Description,Customer
-
 1,2024-11-01,100,USD,Payment,John Doe
-
 2,2024-11-02,200,EUR,Refund,Jane Smith
-
 3,2024-11-03,150,USD,Purchase,Emily Davis
-
 4,2024-11-04,175,GBP,Subscription,Michael Brown
-
+```
 Untuk menampilkan isi kolom pertama dari sebuah file, gunakan perintah berikut:
 ```bash
 awk -F"," '{print $1}' filename
 ```
-Karena nama file yang digunakan dalam contoh ini adalah example_data.csv, maka kata filename diganti dengan nama file tersebut.
-Perintahnya menjadi:
-
-```bash
-awk -F"," '{print $1}' example_data.csv
-```
-**Hasilnya:**
-```
-id
-
-1
-
-2
-
-3
-
-4
-```
+Untuk menampilkan kolom pertama dari sebuah file, maka kata 'filename' diganti dengan nama file yang digunakan, yaitu 'example_data.csv'.
 
 #### B. Opsi (Options)
 
 Perintah AWK memiliki beberapa opsi yang dapat digunakan untuk mengubah cara kerjanya, yaitu:
 
-##### 1.) -F (Pemisah Kolom (Field Separator)):
+**- '-F' (Pemisah Kolom (Field Separator)):**
+Opsi -F digunakan untuk menentukan karakter yang menjadi pemisah antar kolom ketika memproses data. Opsi ini berguna ketika menangani file CSV atau data yang menggunakan karakter pemisah tertentu.
 
-Menentukan karakter yang digunakan sebagai pemisah antar kolom dalam pemrosesan data. Opsi -F digunakan untuk menentukan karakter yang menjadi pemisah antar kolom ketika memproses data. Opsi ini berguna ketika menangani file CSV atau data yang menggunakan karakter pemisah tertentu.
+**- '-v' (Menetapkan Variabel (Set Variables)):**
+Opsi -v memungkinkan kita untuk menetapkan variabel yang nantinya digunakan dalam skrip awk. Opsi ini juga dapat digunakan untuk meneruskan nilai dari luar skrip.
 
-Contoh penggunaan:
-```bash
-echo "2024-11-01" | awk -F"-" '{print $3 "/" $2 "/" $1}'
-```
-**Hasilnya:**
-```
-01/11/2024
-```
-##### 2.) -v (Menetapkan Variabel (Set Variables):
-
-Menetapkan variabel yang akan digunakan dalam skrip AWK. Opsi ini juga dapat digunakan untuk meneruskan nilai dari luar skrip. Opsi -v memungkinkan kita untuk menetapkan variabel yang nantinya digunakan dalam skrip AWK. Opsi ini berguna untuk memasukkan nilai dari luar skrip agar dapat digunakan dalam proses pengolahan data.
-
-Contoh penetapan variabel:
-```bash
-awk -F"," -v var="Amount:" '{print var, $3}' example_data.csv
-```
-**Hasilnya:**
-```
-Amount: Amount
-
-Amount: 100
-
-Amount: 200
-
-Amount: 150
-
-Amount: 175
-```
-
-##### 3.) -f: Menggunakan file sebagai sumber program atau skrip AWK yang akan dijalankan.
+**- '-f':** 
+Menggunakan file sebagai sumber program atau skrip AWK yang akan dijalankan.
 
 #### C. Penggunaan AWK untuk Manipulasi Data
 
-AWK dapat digunakan untuk melakukan berbagai manipulasi data, termasuk perhitungan pada kolom tertentu. Sebagai contoh, jika ingin menghitung jumlah seluruh nilai pada kolom Amount, kita dapat menggunakan perintah berikut:
+awk dapat melakukan berbagai tugas manipulasi data yang kompleks, seperti menghitung jumlah seluruh nilai pada kolom 'Amount' dari 'example_data.csv'. Baris judul (*header*) yang berisi teks 'Amount' pada kolom tersebut; awk menghitung teks sebagai nilai '0', sehingga baris judul tidak memengaruhi hasil penjumlahan '(625)'. kita dapat menggunakan perintah berikut:
 
 ```bash
 awk -F"," '{sum += $3} END {print sum}' example_data.csv
 ```
-**Hasilnya:**
-```
-625
-```
-Pada contoh tersebut, baris pertama merupakan judul kolom yang berisi teks Amount. Ketika digunakan dalam perhitungan, AWK memperlakukan teks tersebut sebagai nilai 0 sehingga tidak memengaruhi hasil penjumlahan.
 
-#### F. Kesalahan Umum dan Pemecahan Masalah
+#### D. Kesalahan Umum dan Pemecahan Masalah
 
 Saat menggunakan AWK, terdapat beberapa kesalahan yang mungkin terjadi, seperti:
 
-- "awk: syntax error": Kesalahan ini biasanya terjadi karena penulisan sintaks perintah yang tidak tepat. Untuk mengatasinya, periksa kembali penulisan perintah yang digunakan.
+**- "awk: syntax error":** Kesalahan ini biasanya terjadi karena penulisan sintaks perintah yang tidak tepat. Untuk mengatasinya, periksa kembali penulisan perintah yang digunakan.
 
-- "awk: cannot open file": Kesalahan ini terjadi ketika AWK tidak dapat membuka file. Pastikan lokasi atau jalur file sudah benar dan file tersebut dapat diakses.
+**- "awk: cannot open file":** Kesalahan ini terjadi ketika AWK tidak dapat membuka file. Pastikan lokasi atau jalur file sudah benar dan file tersebut dapat diakses.
 
-Selain itu, proses debugging dapat dilakukan dengan menggunakan pernyataan print untuk memeriksa nilai variabel dan alur logika dalam skrip.
+Tips debugging yang dapat dilakukan adalah menggunakan pernyataan 'print' untuk memeriksa nilai variabel dan alur logika dalam skrip.
 
 ## Attribute
-Contain attribute of documentation
+**- '-F'** (Pemisah Kolom / Field Separator) 
+— Menentukan karakter yang memisahkan kolom data; berguna untuk file CSV atau data dengan pemisah tertentu.
+**- '-v'** (Menetapkan Variabel / Set Variables) 
+— Menetapkan variabel untuk digunakan dalam skrip awk, termasuk meneruskan nilai dari luar skrip.
+**- '-f'** 
+— Menggunakan file sebagai sumber program awk.
+
 ## Example
 
-Conain of example of code
+Contoh-contoh berikut ini menggunakan sampel berupa data alat tulis. Semua perintah menggunakan file sampel 'data_produk.csv' berikut kecuali pada contoh 2:
+```text
+kode,nama_barang,harga,stok
+B01,Buku Tulis,5000,12
+B02,Pulpen,3000,20
+B03,Penghapus,4000,10
+B04,Pensil,2000,15
+```
 
 ###  code snipet 1
+Contoh berikut ini menampilkan isi kolom kedua 'nama_barang' dari file data_produk.csv dengan menentukan ',' sebagai pemisah kolom menggunakan opsi '-F'.
 
+```bash
+awk -F"," '{print $2}' data_produk.csv
+```
+**Hasilnya:**
+```text
+nama_barang
+Buku Tulis
+Pulpen
+Penghapus
+Pensil
+```
 ###  code snipet 2
+Contoh berikut memanfaatkan *pipeline* ('|') dan opsi '-F":"' untuk memecah string data barang berdasarkan tanda titik dua, lalu memformat ulang tampilannya menjadi baris informasi produk.
+
+```bash
+echo "Pensil:2000:15" | awk -F":" '{print $1 " - Rp" $2 " (Stok: " $3 ")"}'
+```
+**Hasilnya:**
+```text
+Pensil - Rp2000 (Stok: 15)
+```
 
 ###  code snipet 3
+Contoh berikut menggunakan opsi '-v' untuk menetapkan variabel 'label' dari luar skrip, kemudian mencetak nilai variabel tersebut bersama isi kolom ketiga (harga) pada setiap baris file `data_produk.csv`.
+
+```bash
+awk -F"," -v label="Harga:" '{print label, $3}' data_produk.csv
+```
+**Hasilnya:**
+```text
+Harga: harga
+Harga: 5000
+Harga: 3000
+Harga: 4000
+Harga: 2000
+```
 
 ###  code snipet 4
+Contoh berikut menampilkan isi kolom pertama (kode) dan kolom kedua (nama barang) sekaligus dari file data_produk.csv.
+
+```bash
+awk -F"," '{print $1, $2}' data_produk.csv
+```
+**Hasilnya:**
+```text
+kode nama_barang
+B01 Buku Tulis
+B02 Pulpen
+B03 Penghapus
+B04 Pensil
+```
 
 ###  code snipet 5
+Contoh berikut menghitung jumlah seluruh nilai pada kolom keempat (stok) dengan variabel akumulator 'total' dan mencetak hasilnya di akhir pembacaan file melalui blok END. Teks judul kolom 'stok' pada baris pertama otomatis dihitung sebagai 0 oleh awk sehingga tidak memengaruhi total akhir.
+
+```bash
+awk -F"," '{total += $4} END {print total}' data_produk.csv
+```
+**Hasilnya:**
+```text
+57
+```
 
 ## Security and Privacy
-
-Contain of information about security and privacy
+Informasi mengenai keamanan dan privasi tidak dicantumkan pada materi maupun sumber referensi yang digunakan.
 
 ## Technical Summary
-Contain of information about tecnical things
+- awk adalah bahasa pemindaian dan pemrosesan pola untuk menangani file teks, ekstraksi data, dan pembuatan laporan.
+- Perintah `awk` digunakan untuk pemrosesan teks, mengekstraksi kolom tertentu dari file, melakukan perhitungan, hingga manipulasi data yang kompleks.
+- Opsi perintah yang dibahas meliputi `-F` (menentukan pemisah kolom), `-v` (menetapkan variabel dalam skrip dari luar), dan `-f` (menggunakan file sebagai sumber program AWK).
+- Dalam perhitungan numerik seperti penjumlahan kolom `Amount` pada `example_data.csv`, teks pada baris judul (*header*) dihitung oleh AWK sebagai nilai `0` sehingga tidak mengubah hasil penjumlahan.
+- Kesalahan umum yang mungkin ditemui adalah `awk: syntax error` (penulisan sintaks tidak tepat) dan `awk: cannot open file` (jalur file perlu dipastikan benar dan dapat diakses).
+- Pernyataan `print` dapat digunakan sebagai *debugging* untuk memeriksa nilai variabel dan alur logika.
 
 
 ## Spesifications
-
-Contain of information about technology spesification
+Informasi mengenai spesifikasi tidak dicantumkan pada materi maupun sumber referensi yang digunakan.
 
 ## Compability
-
-Contain of compability of subject to another technology, using table for this kind of informtion.
+Informasi mengenai kompatibilitas tidak dicantumkan pada materi maupun sumber referensi yang digunakan.
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
-- ref 1
-- ref 2
-
+- W3Schools. (n.d.). *Bash awk - Pattern scanning and processing language*. https://www.w3schools.com/bash/bash_awk.php
 
 
