@@ -26,13 +26,13 @@ id,Created,Amount,Currency,Description,Customer
 4,2024-11-04,175,GBP,Subscription,Michael Brown
 
 Untuk menampilkan isi kolom pertama dari sebuah file, gunakan perintah berikut:
-```
+```bash
 awk -F"," '{print $1}' filename
 ```
 Karena nama file yang digunakan dalam contoh ini adalah example_data.csv, maka kata filename diganti dengan nama file tersebut.
 Perintahnya menjadi:
 
-```
+```bash
 awk -F"," '{print $1}' example_data.csv
 ```
 **Hasilnya:**
@@ -57,7 +57,7 @@ Perintah AWK memiliki beberapa opsi yang dapat digunakan untuk mengubah cara ker
 Menentukan karakter yang digunakan sebagai pemisah antar kolom dalam pemrosesan data. Opsi -F digunakan untuk menentukan karakter yang menjadi pemisah antar kolom ketika memproses data. Opsi ini berguna ketika menangani file CSV atau data yang menggunakan karakter pemisah tertentu.
 
 Contoh penggunaan:
-```
+```bash
 echo "2024-11-01" | awk -F"-" '{print $3 "/" $2 "/" $1}'
 ```
 **Hasilnya:**
@@ -69,7 +69,7 @@ echo "2024-11-01" | awk -F"-" '{print $3 "/" $2 "/" $1}'
 Menetapkan variabel yang akan digunakan dalam skrip AWK. Opsi ini juga dapat digunakan untuk meneruskan nilai dari luar skrip. Opsi -v memungkinkan kita untuk menetapkan variabel yang nantinya digunakan dalam skrip AWK. Opsi ini berguna untuk memasukkan nilai dari luar skrip agar dapat digunakan dalam proses pengolahan data.
 
 Contoh penetapan variabel:
-```
+```bash
 awk -F"," -v var="Amount:" '{print var, $3}' example_data.csv
 ```
 **Hasilnya:**
@@ -91,7 +91,7 @@ Amount: 175
 
 AWK dapat digunakan untuk melakukan berbagai manipulasi data, termasuk perhitungan pada kolom tertentu. Sebagai contoh, jika ingin menghitung jumlah seluruh nilai pada kolom Amount, kita dapat menggunakan perintah berikut:
 
-```
+```bash
 awk -F"," '{sum += $3} END {print sum}' example_data.csv
 ```
 **Hasilnya:**
