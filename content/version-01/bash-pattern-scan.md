@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "1. Bash Pattern Scan (awk)"
 group: "bash"
 sorts: 1
