@@ -51,6 +51,30 @@ Contoh: izin 755 berarti pemilik bisa membaca, menulis, dan menjalankan (7), sed
 755
 ```
 
+###  code snipet 3 - Melihat izin dan pemilik file
+
+Menampilkan izin, pemilik, dan grup dari sebuah file.
+
+```bash
+ls -l file.txt
+```
+
+###  code snipet 4 - Melihat izin folder
+
+Menampilkan izin folder itu sendiri, bukan isinya.
+
+```bash
+ls -ld project
+```
+
+###  code snipet 5 - Melihat pengguna dan grup
+
+Menampilkan ID pengguna dan daftar grup akun yang sedang dipakai.
+
+```bash
+id
+```
+
 ## Security and Privacy
 
 - Izin dan kepemilikan menentukan siapa yang boleh mengakses file. Izin yang terlalu longgar membuat data bisa dibaca atau diubah orang lain.
@@ -60,6 +84,18 @@ Contoh: izin 755 berarti pemilik bisa membaca, menulis, dan menjalankan (7), sed
 File Permissions and Ownership merupakan mekanisme pengelolaan hak akses dan kepemilikan file dalam sistem operasi berbasis Unix/Linux. Sistem ini menggunakan tiga jenis izin, yaitu read, write, dan execute, yang diberikan kepada owner, group, dan others.
 
 Pengelolaan hak akses dilakukan menggunakan perintah chmod, sedangkan pengaturan kepemilikan menggunakan chown dan chgrp. Hak akses juga dapat direpresentasikan dalam bentuk numerik dengan nilai 0 hingga 7 untuk mempermudah pengaturan melalui terminal.
+
+## Spesifications
+
+- Nama dokumentasi:	File Permissions and Ownership
+- Fungsi:	Mengatur hak akses dan kepemilikan file serta direktori.
+- Kategori pengguna:	`Owner, Group, dan Others.`
+- Jenis hak akses: Read (r), Write (w), dan Execute (x).
+- Representasi hak akses:	Simbolis dan numerik.
+- Rentang nilai numerik:	0 sampai 7.
+- Contoh permission:	755 dan rwxr-xr--.
+- Perintah terkait:	`chmod, chown, dan chgrp.`
+- Lingkungan penggunaan:	Sistem operasi Unix-like.
 
 ## Compability
 
