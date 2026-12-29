@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 23:22:00 +0700
+date: 2026-12-28T23:22:00+07:00
 title: Bash Build Commands (xargs)
 group: Bash
 sorts: 9
