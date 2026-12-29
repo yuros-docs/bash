@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 23:14:00 +0700
+date: 2026-12-28T23:14:00+07:00
 title: Bash Pipes (|)
 group: Bash
 sorts: 8
