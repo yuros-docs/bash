@@ -113,7 +113,12 @@ Perintah `kill` berfungsi untuk menghentikan proses atau mengirimkan sinyal tert
 
 ## Compability
 
-Perintah `kill` digunakan pada sistem operasi berbasis Unix-like, seperti Linux dan Unix. Perintah ini digunakan untuk menghentikan proses berdasarkan Process ID (PID).
+| Komponen | Keterangan |
+|---|---|
+| Lingkungan | Sistem operasi berbasis Unix-like, seperti Linux dan Unix. |
+| Perintah | `kill` |
+| Kegunaan | Menghentikan proses berdasarkan Process ID (PID). |
+| Opsi | `-9`, `-l`, `-s` |
 
 ## Reference
 
