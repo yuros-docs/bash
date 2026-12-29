@@ -130,7 +130,12 @@ Perintah `wget` digunakan untuk mengunduh file dari web secara non-interaktif. P
 
 ## Compability
 
-Perintah `wget` dapat digunakan pada sistem operasi berbasis Unix-like, seperti Linux. Perintah ini mendukung pengunduhan file melalui jaringan secara non-interaktif.
+| Komponen | Keterangan |
+|---|---|
+| Lingkungan | Sistem operasi berbasis Unix-like, seperti Linux. |
+| Perintah | `wget` |
+| Kegunaan | Mengunduh file dari web secara non-interaktif. |
+| Opsi | `-b`, `-q`, `-r`, `-c`, `--limit-rate`, `-i` |
 
 ## Reference
 
