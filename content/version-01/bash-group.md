@@ -55,6 +55,22 @@ chgrp -v developers file.txt
 changed group of 'file.txt' from staff to developers
 ```
 
+###  code snipet 4 - Mengganti grup beberapa file
+
+Mengganti grup pada beberapa file sekaligus.
+
+```bash
+chgrp developers file1.txt file2.txt
+```
+
+###  code snipet 5 - Mengikuti grup file lain
+
+Menyamakan grup suatu file dengan grup file acuan.
+
+```bash
+chgrp --reference=file1.txt file2.txt
+```
+
 ## Security and Privacy
 
 Perubahan kelompok kepemilikan yang tidak tepat dapat menyebabkan pengaturan akses menjadi tidak sesuai. Hal ini berpotensi memberikan kesempatan kepada kelompok pengguna yang tidak semestinya untuk mengakses file.
@@ -66,7 +82,7 @@ Perintah Bash `chgrp` menyediakan beberapa opsi tambahan, seperti `-R` untuk men
 
 Penggunaan `chgrp` membantu administrator dalam mengelola kelompok kepemilikan file sehingga pengaturan sistem dapat disesuaikan dengan kebutuhan pengguna.
 
-## Specification
+## Specifications
 Informasi umum yang dicantumkan:
 - Jenis perintah: Command-line utility.
 - Lingkungan penggunaan: Sistem operasi berbasis Unix/Linux.
