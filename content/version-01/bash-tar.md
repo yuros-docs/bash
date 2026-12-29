@@ -96,9 +96,26 @@ file2
 - Perintah ini menyediakan berbagai opsi untuk membuat arsip baru, mengekstrak file, menampilkan daftar isi arsip, mengintegrasikan kompresi gzip, serta menampilkan informasi file yang sedang diproses.
 - Dapat mengelola sejumlah file dalam satu arsip sehingga proses penyimpanan.
 
+## Spesifications
+- Nama perintah: `tar`
+- Fungsi: Membuat, mengelola, memodifikasi, menampilkan isi, dan mengekstrak file dari arsip.
+- Format arsip: .tar
+- Format kompresi: .tar.gz menggunakan Gzip.
+- Sintaks umum: `tar [options] archive_name file1 file2 ...`
+- Opsi perintah:
+  - `-c` : Membuat arsip baru.
+  - `-x` : Mengekstrak file dari arsip.
+  - `-t` : Menampilkan daftar isi arsip.
+  - `-z` : Menggunakan Gzip untuk kompresi atau dekompresi.
+  - `-v` : Menampilkan proses secara terperinci.
+  - `-f` : Menentukan nama file arsip.
+
 ## Compability
-- Perintah `tar` dapat digunakan pada lingkungan sistem operasi berbasis Unix/Linux yang menyediakan utilitas TAR dan mendukung penggunaan terminal Bash.
-- Arsip yang dihasilkan memiliki format TAR sehingga dapat digunakan bersama aplikasi pengelola arsip yang mendukung format tersebut. Apabila dikombinasikan dengan gzip, arsip dapat menghasilkan format .tar.gz yang juga didukung oleh berbagai aplikasi pengelola arsip.
+
+| Teknologi | Keterangan |
+|---|---|
+| gzip | Arsip bisa dikompres atau didekompres lewat opsi `-z` |
+| Format TAR | `tar` dapat membuat, melihat isi, dan mengekstrak arsip |
 
 ## Reference
 
