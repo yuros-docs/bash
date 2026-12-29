@@ -29,8 +29,6 @@ chmod [options] mode[,mode] file1 [file2 ...]
 
 ###  code snipet 1 - Sintaks
 
-
-
 ```bash
 chmod [options] mode[,mode] file1 [file2 ...]
 ```
@@ -55,6 +53,22 @@ chmod -v 755 file.txt
 mode of 'file.txt' changed from 0644 (rw-r--r--) to 0755 (rwxr-xr-x)
 ```
 
+###  code snipet 4 - Memberi izin eksekusi
+
+Membuat script bisa dijalankan oleh pemiliknya.
+
+```bash
+chmod u+x script.sh
+```
+
+###  code snipet 5 - Mengatur izin dengan angka
+
+Pemilik bisa membaca dan menulis, sedangkan grup dan pengguna lain hanya bisa membaca.
+
+```bash
+chmod 644 file.txt
+```
+
 ## Security and Privacy
 
 Perintah `chmod` memiliki peran penting dalam menjaga keamanan dan privasi data karena memungkinkan pengguna mengatur hak akses terhadap file dan direktori.
@@ -67,6 +81,16 @@ Penggunaan opsi -R perlu dilakukan secara hati-hati karena perubahan hak akses a
 Perintah Bash chmod merupakan utilitas yang digunakan untuk mengubah hak akses file dan direktori pada sistem operasi berbasis Unix/Linux. Perintah ini mendukung pengaturan izin membaca, menulis, dan menjalankan file melalui representasi numerik maupun simbolis.
 
 Selain itu, chmod menyediakan opsi -R untuk perubahan hak akses secara rekursif dan -v untuk menampilkan informasi proses perubahan. Penggunaan perintah ini membantu mengelola keamanan serta pengendalian akses terhadap file dan direktori.
+
+## Spesifications
+- Nama perintah: `chmod`
+- Fungsi: Mnegubah hak akses file dan direktori
+- Sintaks: `chmod [options] mode[,mode] file1 [file2 ...]`
+- Parameter utama: `option, mode` dan `file`
+- Jenis hak akses: Read (r), Write (w), dan Execute (x).
+- Metode pengaturan: Numerik dan simbolis
+- Opsi yang digunakan: `-R` dan `-V`
+- Lingkungan penggunaan: Sistem operasi Unix-like melalui terminal.
 
 ## Compability
 
