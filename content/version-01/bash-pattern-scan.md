@@ -61,8 +61,10 @@ Tips debugging yang dapat dilakukan adalah menggunakan pernyataan 'print' untuk 
 ## Attribute
 **- '-F'** (Pemisah Kolom / Field Separator) 
 — Menentukan karakter yang memisahkan kolom data; berguna untuk file CSV atau data dengan pemisah tertentu.
+
 **- '-v'** (Menetapkan Variabel / Set Variables) 
 — Menetapkan variabel untuk digunakan dalam skrip awk, termasuk meneruskan nilai dari luar skrip.
+
 **- '-f'** 
 — Menggunakan file sebagai sumber program awk.
 
@@ -118,7 +120,7 @@ Harga: 2000
 ```
 
 ###  code snipet 4
-Contoh berikut menampilkan isi kolom pertama (kode) dan kolom kedua (nama barang) sekaligus dari file data_produk.csv.
+Contoh berikut menampilkan isi kolom pertama (kode) dan kolom kedua (nama_barang) sekaligus dari file data_produk.csv.
 
 ```bash
 awk -F"," '{print $1, $2}' data_produk.csv
