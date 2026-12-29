@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Bash Remove Section (cut)"
-group: ""
+group: "bash"
 sorts: 3
 terms: "programing"
 owner: Nabila Faadhillah Hasna
@@ -49,7 +49,7 @@ Digunakan untuk memilih kolom tertentu yang ingin ditampilkan.
 Digunakan untuk menampilkan seluruh kolom selain kolom yang telah dipilih.
 
 #### C. Menentukan Pembatas (Specify a Delimiter)
-Opsi `-d` memungkinkan kita untuk menentukan karakter yang digunakan sebagai pemisah antar kolom.
+Opsi -d digunakan untuk menentukan karakter yang berfungsi sebagai pemisah antar kolom ketika memproses data. Secara default, cut menggunakan karakter *tab* sebagai pembatas, dan pembatas yang ditentukan harus berupa satu karakter.
 
 Sebagai contoh, untuk menentukan koma sebagai pembatas dan menampilkan kolom pertama:
 ```bash
@@ -63,7 +63,7 @@ Sienna	Davis	40
 ```
 
 #### D. Memilih Kolom Tertentu (Select Specific Fields)
-Opsi `-f` memungkinkan kita untuk menentukan bidang atau kolom tertentu yang ingin ditampilkan dari sebuah file.
+Opsi -f digunakan untuk memilih bidang atau kolom tertentu yang ingin ditampilkan dari setiap baris, termasuk rentang kolom (seperti 1-2 atau 2-3). Penomoran bidang dan posisi pada cut dimulai dari angka 1.
 
 Sebagai contoh, untuk mengambil kolom pertama dan kedua:
 ```bash
@@ -77,7 +77,7 @@ Sienna	Davis
 ```
 
 #### E. Menampilkan Kolom Selain yang Dipilih (Show Complement)
-Opsi `--complement` digunakan untuk menampilkan semua kolom, kecuali kolom yang telah ditentukan.
+Opsi --complement digunakan untuk menampilkan seluruh bidang atau kolom kecuali kolom yang telah dipilih melalui opsi -f.
 
 Sebagai contoh, untuk menampilkan seluruh kolom selain kolom pertama:
 ```bash
