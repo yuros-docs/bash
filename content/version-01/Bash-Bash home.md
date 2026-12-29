@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: Bash Home
-group: 3D
+title: "Bash Home"
+group: "3D"
 sorts: 1
 terms: "programing"
 owner: Syah Bandan Nuzi
-description: Description of the Bash programming language, Bash Home
+description: "Description of the Bash programming language, Bash Home"
 ---
 
----
-## 10. __Bash Home__
----
-### Memahami Shell  
+## General
+__Bash Home__  
+
+__Memahami Shell__  
 Shell adalah antarmuka berbasis teks yang memungkinkan Anda berkomunikasi dengan komputer Anda.  
 Terdapat berbagai jenis shell, tetapi Bash (Bourne Again SHell) adalah yang paling populer karena kuat dan mudah digunakan.  
 
@@ -27,7 +27,7 @@ __Mengapa Menggunakan Bash?__
 - Menyediakan riwayat perintah dan penyelesaian otomatis dengan tombol Tab untuk kemudahan penggunaan.
 - Dapat diintegrasikan dengan alat Unix/Linux lainnya untuk otomatisasi.
 
-### __Belajar Melalui Contoh__  
+__Belajar Melalui Contoh__  
 Dalam tutorial ini, kami akan menunjukkan kepada Anda perintah Bash seperti ini:
 ```
 bash --version
@@ -100,7 +100,9 @@ Memproses laporan_3.txt
 ```
 5. Menjalankan perintah berulang untuk setiap nama berkas dalam daftar secara otomatis.
 ```
-for file in laporan_1.txt laporan_2.txt laporan_3.txt; do echo "Memproses $file"; done
+for file in laporan_1.txt laporan_2.txt laporan_3.txt; do
+  echo "Memproses $file"
+done
 ```
 
 ---
