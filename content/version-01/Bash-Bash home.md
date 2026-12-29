@@ -109,6 +109,18 @@ for file in laporan_1.txt laporan_2.txt laporan_3.txt; do echo "Memproses $file"
 Tidak ada
 
 ---
+## Technical Summary
+
+- Shell & portabilitas: Bash tersedia luas di lingkungan Unix/Linux dan mendukung integrasi pipeline serta utilitas baris perintah.
+- Perintah inti pada materi: Cek versi (bash --version), navigasi/daftar berkas (pwd, ls -la, ls -R), pembuatan struktur (mkdir -p, touch), pencarian teks (grep -n), dan iterasi (for).
+
+---
+## Spesifications
+
+- GNU bash 5.2.21(1)-release (x86_64-pc-linux-gnu), lisensi GPLv3+.
+- Flag yang dipakai: -la, -R, -p, -n.
+
+---
 ## Compability 
 
 | Alat / Komponen | Cocok? | Keterangan singkat |
