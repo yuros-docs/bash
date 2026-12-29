@@ -173,7 +173,13 @@ Perintah `curl` digunakan untuk mentransfer data dari atau ke server melalui ber
 
 ## Compability
 
-Perintah `curl` dapat digunakan pada berbagai sistem operasi, termasuk Linux, macOS, dan Windows. Perintah ini mendukung berbagai protokol transfer data, seperti HTTP, HTTPS, dan FTP.
+| Komponen | Keterangan |
+|---|---|
+| Lingkungan | Linux, macOS, dan Windows. |
+| Perintah | `curl` |
+| Kegunaan | Mentransfer data dari atau ke server melalui URL. |
+| Protokol | HTTP, HTTPS, FTP, dan protokol lainnya. |
+| Opsi | `-O`, `-L`, `-I`, `-d`, `-u` |
 
 ## Reference
 
