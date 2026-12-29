@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Bash Compare Files (diff)"
-group: ""
+group: "bash"
 sorts: 10
 terms: "programing"
 owner: Nabila Faadhillah Hasna
