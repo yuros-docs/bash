@@ -94,11 +94,24 @@ Opsi -e memberi kata sandi pada arsip. Fitur ini dapat membantu membatasi akses 
 - Perintah Bash zip melakukan pengarsipan dan kompresi file ke dalam format ZIP. 
 - Perintah ini menyediakan beberapa opsi tambahan untuk mengelola isi arsip, seperti menambahkan direktori secara rekursif, memperbarui file, menghapus file, mengenkripsi arsip, serta mengecualikan file tertentu.
 
+## Spesifications
+- Nama perintah: `zip`
+- Fungsi: Menggabungkan dan mengompresi file ke dalam arsip ZIP.
+- Format arsip: .zip
+- Sintaks umum: `zip archive.zip file1 file2 ...`
+- Opsi perintah:
+  - `-r` : Mengompresi direktori beserta seluruh isi di dalamnya secara rekursif.
+  - `-u` : Memperbarui file dalam arsip berdasarkan file yang lebih baru.
+  - `-d` : Menghapus file dari arsip ZIP.
+  - `-e` : Mengenkripsi isi arsip ZIP.
+  - `-x` : Mengecualikan file tertentu agar tidak dimasukkan ke arsip.
+    
 ## Compability
 
-Perintah zip dapat digunakan pada lingkungan command-line yang menyediakan utilitas ZIP dan mendukung penggunaan perintah Bash.
-
-Hasil arsip yang dihasilkan menggunakan format ZIP sehingga dapat digunakan bersama berbagai aplikasi pengelola arsip yang mendukung format tersebut. Untuk membuka atau mengekstrak arsip, pengguna dapat menggunakan utilitas seperti unzip.
+| Teknologi | Keterangan |
+|---|---|
+| Format ZIP | `zip` mengemas dan mengompres file menjadi arsip ZIP |
+| Enkripsi kata sandi | Arsip bisa dikunci lewat opsi `-e` |
 
 ## Reference
 
