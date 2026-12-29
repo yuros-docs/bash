@@ -186,7 +186,12 @@ Perintah `ping` digunakan untuk menguji konektivitas antara perangkat dan host j
 
 ## Compability
 
-Perintah `ping` dapat digunakan pada sistem operasi berbasis Unix-like, seperti Linux. Pada Linux, perintah `ping` akan terus mengirimkan paket sampai dihentikan secara manual menggunakan `Ctrl+C`.
+| Komponen | Keterangan |
+|---|---|
+| Lingkungan | Sistem operasi berbasis Unix-like, seperti Linux. |
+| Perintah | `ping` |
+| Kegunaan | Memeriksa konektivitas jaringan dengan mengirimkan paket ICMP. |
+| Opsi | `-c`, `-i`, `-t`, `-q`, `-s` |
 
 ## Reference
 
