@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Bash Sort Lines (sort)"
-group: ""
+group: "bash"
 sorts: 4
 terms: "programing"
 owner: Nabila Faadhillah Hasna
@@ -56,7 +56,7 @@ Menghapus baris yang memiliki data duplikat.
 Menentukan karakter pemisah antarkolom.
 
 #### C. Mengurutkan Secara Terbalik (Sort in Reverse Order)
-Opsi `-r` digunakan untuk mengurutkan baris dalam urutan terbalik. Jika opsi ini tidak digunakan, perintah `sort` akan mengurutkan baris secara menaik.
+Opsi `-r` digunakan untuk mengurutkan baris dalam urutan terbalik (menurun). Jika opsi ini tidak digunakan, perintah `sort` akan mengurutkan baris secara menaik. 
 
 ```bash
 sort -r fruits.txt
