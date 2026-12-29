@@ -104,8 +104,19 @@ file.txt 100% 79 9.6KB/s 00:00
 Perintah `scp` digunakan untuk menyalin file secara aman antarhost dalam jaringan. Secara bawaan, `scp` memakai port 22, dan autentikasi bisa menggunakan file kunci privat lewat opsi `-i`. 
 Folder dapat disalin beserta isinya dengan opsi `-r`. Keluarannya dapat memuat progres transfer, ukuran file, kecepatan, dan perkiraan sisa waktu.
 
+## Spesifications
+- Jenis: perintah untuk menyalin file antarhost secara aman
+- Format: `scp file user@hostname:/path`
+- Port bawaan: 22
+- Autentikasi: kata sandi atau file kunci privat (`-i`)
+- Pembatasan bandwidth: opsi `-l`, dalam Kbit/s
+
 ## Compability
-- SSH: pada mode verbose, terlihat `scp` menjalankan program `ssh` (`/usr/bin/ssh`) untuk koneksinya.
+
+| Teknologi | Keterangan |
+|---|---|
+| SSH | Mode verbose (`-v`) menunjukkan `scp` menjalankan program `ssh` |
+| Kunci privat | Mendukung autentikasi memakai file kunci lewat opsi `-i` |
 
 ## Reference
 W3Schools. (n.d.). *Bash Secure Copy (scp)*. Retrieved December 28, 2026, from https://www.w3schools.com/bash/bash_scp.php
