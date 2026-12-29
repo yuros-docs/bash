@@ -102,6 +102,18 @@ extracting: file2
 - Perintah Bash unzip merupakan utilitas yang digunakan untuk mengekstrak file dari arsip berformat ZIP. 
 - Perintah ini menyediakan berbagai opsi untuk membantu pengguna mengelola proses ekstraksi, seperti melihat daftar isi arsip, menguji integritas file, menentukan lokasi penyimpanan, menimpa file yang sudah ada, dan mengecualikan file tertentu.
 
+## Spesifications
+- Nama perintah: `unzip`
+- Fungsi: Mengekstrak file yang tersimpan di dalam arsip ZIP.
+- Format arsip yang digunakan: .zip
+- Sintaks umum: `unzip [options] archive.zip`
+- Opsi perintah:
+  - `-l` : Menampilkan daftar file di dalam arsip ZIP tanpa mengekstraknya.
+  - `-t` : Menguji integritas arsip ZIP.
+  - `-d` : Menentukan direktori tujuan ekstraksi.
+  - `-o` : Menimpa file yang sudah ada tanpa meminta konfirmasi.
+  - `-x` : Mengecualikan file tertentu dari proses ekstraksi.
+
 ## Compability
 
 | Teknologi | Keterangan |
