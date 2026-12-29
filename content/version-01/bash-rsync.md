@@ -98,6 +98,13 @@ rsync -av --progress /local/dir/ user@example.com:/remote/dir/
 - Jenis: perintah rsync
 - Membandingkan waktu dan ukuran file untuk menyinkronkan data.
 
+## Spesifications
+- Jenis: perintah untuk mentransfer dan menyinkronkan file
+- Format: `rsync -avz source user@hostname:/path`
+- Metode pemeriksaan: waktu (timestamp) dan ukuran file
+- Kompresi: opsional lewat `-z`
+- Simulasi: opsi `--dry-run` atau `-n`
+
 ## Compability
 
 | Teknologi | Keterangan |
