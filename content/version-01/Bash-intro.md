@@ -2,7 +2,7 @@
 date: 2026-12-29T09:00:00+07:00
 title: "Bash intro (Bourne Again SHell)"
 group: "bash"
-sorts: 1
+sorts: 2
 terms: "programing"
 owner: Yodit semdanu wibisono khalif
 description: "A basic introductory guide to Bash, a brief history, functions, attributes, and simple script usage examples for beginners." 
