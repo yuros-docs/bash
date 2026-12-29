@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Bash Translate (tr)"
-group: ""
+group: "bash"
 sorts: 9
 terms: "programing"
 owner: Nabila Faadhillah Hasna
