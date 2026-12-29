@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Bash Unique Lines (uniq)"
-group: ""
+group: "bash"
 sorts: 8
 terms: "programing"
 owner: Nabila Faadhillah Hasna
@@ -55,7 +55,7 @@ cherry
 Perintah `sort -u` juga memberikan hasil yang sama dalam satu perintah. Gunakan `uniq` ketika membutuhkan opsi tambahan, seperti menghitung jumlah kemunculan baris.
 
 #### B. Menghitung Kemunculan Setiap Baris (-c)
-Opsi `-c` digunakan untuk menampilkan jumlah kemunculan setiap baris dalam file.
+Opsi -c digunakan untuk menampilkan jumlah kemunculan setiap baris dalam file. Agar seluruh duplikat terhitung dengan benar, data perlu diurutkan terlebih dahulu dengan sort sehingga baris yang sama saling berdekatan.
 
 Contoh: Menghitung Baris Duplikat
 ```bash
@@ -69,7 +69,7 @@ sort fruits.txt | uniq -c
 ```
 
 #### C. Menampilkan Baris yang Berulang (-d)
-Opsi `-d` digunakan untuk menampilkan hanya baris yang muncul lebih dari satu kali.
+Opsi -d digunakan untuk menampilkan hanya baris yang muncul lebih dari satu kali dalam input yang memiliki duplikat berdekatan.
 
 Contoh: Menampilkan Baris yang Berulang
 ```bash
@@ -82,7 +82,7 @@ banana
 ```
 
 #### D. Menampilkan Baris yang Tidak Berulang (-u)
-Opsi `-u` digunakan untuk menampilkan hanya baris yang muncul tepat satu kali.
+Opsi -u digunakan untuk menampilkan hanya baris yang muncul tepat satu kali dan tidak memiliki pengulangan.
 
 Contoh: Menampilkan Baris yang Muncul Sekali
 ```bash
