@@ -137,7 +137,11 @@ Perintah `uptime` digunakan untuk memantau lama sistem berjalan dan melihat gamb
 
 ## Compability
 
-Perintah `uptime` tersedia pada sistem operasi berbasis Unix-like, seperti Linux. Perintah ini digunakan untuk menampilkan informasi lama sistem berjalan dan rata-rata beban sistem.
+| Komponen | Keterangan |
+|---|---|
+| Lingkungan | Sistem operasi berbasis Unix-like, seperti Linux. |
+| Perintah | `uptime` |
+| Kegunaan | Menampilkan lama sistem berjalan, jumlah pengguna yang login, dan rata-rata beban sistem. |
 
 ## Reference
 
