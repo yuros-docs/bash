@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 21:48:00 +0700
+date: 2026-12-28T21:48:00+07:00
 title: Bash Manual (man)
 group: Bash
 sorts: 5
@@ -46,6 +46,12 @@ Membuka dokumentasi perintah `grep`:
 Alternatif pada Git Bash untuk Windows karena perintah `man` tidak didukung:
 ```bash
 [user@localhost] $ ls --help
+```
+
+### code snipet 5
+Membuka dokumentasi perintah `grep` di Git Bash Windows menggunakan opsi `--help`:
+```bash
+[user@localhost] $ grep --help
 ```
 
 ## Security and Privacy
