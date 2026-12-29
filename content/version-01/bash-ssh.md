@@ -41,48 +41,54 @@ Contoh:
 ###  code snipet 1 - Opsi -p (Port)
 Menentukan port tujuan pada host jarak jauh. Secara bawaan SSH memakai port 22.
 
-`ssh -p 2222 user@example.com`
-`user@example.com's password:`
+```ssh -p 2222 user@example.com
+user@example.com's password:
+```
 
 ###  code snipet 2 - Opsi -i (File Identitas)
 
 Menentukan file kunci privat untuk autentikasi. Berguna jika kamu punya kunci khusus untuk suatu server.
 
-`ssh -i /path/to/private_key user@example.com`
-`user@raspberrypi:~ $`
+```ssh -i /path/to/private_key user@example.com
+user@raspberrypi:~ $
+```
 
 ###  code snipet 3 - Opsi -v (Mode Verbose)
 
 Menampilkan informasi rinci tentang proses koneksi SSH. Berguna untuk mencari penyebab masalah (debugging).
 
-`ssh -v user@example.com`
-`OpenSSH_9.6p1, OpenSSL 3.2.1 30 Jan 2024`
-`debug1: Reading configuration data /home/user/.ssh/config`
-`debug1: Reading configuration data /etc/ssh/ssh_config`
-`debug1: Connecting to example.com [93.184.215.14] port 22.`
-`debug1: Connection established.`
-`.....`
+```ssh -v user@example.com`
+OpenSSH_9.6p1, OpenSSL 3.2.1 30 Jan 2024`
+debug1: Reading configuration data /home/user/.ssh/config`
+debug1: Reading configuration data /etc/ssh/ssh_config`
+debug1: Connecting to example.com [93.184.215.14] port 22.`
+debug1: Connection established.
+..... ```
 
-###  code snipet 4 - Opsi -C (Kompresi)
+
+### code snipet 4 - Opsi -C (Kompresi)
 
 Mengaktifkan kompresi, yang bisa mempercepat transfer karena data yang dikirim lewat jaringan jadi lebih kecil.
 
-`ssh -C user@example.com`
-`user@example.com's password:`
+```ssh -C user@example.com
+user@example.com's password:
+```
 
 ###  code snipet 5 - Opsi -X (X11 Forwarding)
 
 Memungkinkan untuk menjalankan aplikasi grafis di server jarak jauh dan menampilkannya di komputer.
 
-`ssh -X user@example.com`
-`user@example.com's password:`
+```ssh -X user@example.com
+user@example.com's password:
+```
 
 ### code snipet 6 - Opsi -o (Menentukan Opsi)
 
 Menentukan opsi SSH langsung di baris perintah. Berguna untuk menimpa pengaturan konfigurasi.
 
-`ssh -o StrictHostKeyChecking=no user@example.com`
-`user@example.com's password:`
+```ssh -o StrictHostKeyChecking=no user@example.com
+user@example.com's password:
+```
 
 ## Security and Privacy
 
@@ -103,10 +109,10 @@ SSH memakai model client-server. Perintah `ssh` adalah client, sedangkan server 
 
 ## Compability
 
-- Linux dan macOS: umumnya sudah tersedia.
-- Windows 10 dan 11: lewat fitur OpenSSH Client.
-- Android: lewat aplikasi seperti Termux.
-- iOS: lewat aplikasi pihak ketiga.
+| Teknologi | Keterangan |
+|---|---|
+| X11 | Aplikasi grafis dari server bisa ditampilkan lewat opsi `-X` |
+| Kunci privat | Mendukung autentikasi memakai file kunci lewat opsi `-i` |
 
 ## Reference
 - W3Schools. (n.d.). Bash ssh command. Retrieved December 28, 2026, from https://www.w3schools.com/bash/bash_ssh.php
