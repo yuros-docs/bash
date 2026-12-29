@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "Bash Stream Editor (sed)"
-group: ""
+group: "bash"
 sorts: 2
 terms: "programing"
 owner: Nabila Faadhillah Hasna
@@ -41,22 +41,22 @@ Line 2
 Perintah `sed` memiliki beberapa opsi yang dapat digunakan untuk mengatur cara kerjanya dalam memproses teks, yaitu:
 
 **- '-i' (Edit In Place):**
-Mengubah isi file secara langsung tanpa harus menyimpan hasilnya secara terpisah.
+Opsi -i digunakan untuk mengubah isi file secara langsung tanpa harus menyimpan hasilnya secara terpisah. Tanpa opsi ini, hasil pengolahan sed ditampilkan ke keluaran standar (*standard output*), sehingga perlu dialihkan ke file lain untuk menyimpan perubahan. Khusus pada macOS, opsi ini memerlukan tambahan string kosong setelah opsi (`sed -i ''`).
 
 **- '-e' (Expression):**
-Menambahkan skrip ke dalam perintah `sed` yang akan dijalankan.
+Opsi -e digunakan untuk menambahkan skrip atau ekspresi perintah ke dalam perintah sed yang akan dijalankan.
 
 **- '-n' (Suppress Printing):**
-Menghentikan pencetakan baris secara otomatis (biasanya digunakan bersama perintah `p` untuk menentukan baris yang ditampilkan).
+Opsi -n digunakan untuk menghentikan pencetakan otomatis pada *pattern space*. Secara default, sed mencetak setiap baris dari input ke output, sehingga opsi ini biasanya bersama perintah p—untuk menentukan baris tertentu saja yang ingin ditampilkan.
 
 **- '-E' (Extended Regular Expressions):**
-Menggunakan ekspresi reguler yang diperluas agar pencocokan pola teks lebih fleksibel dibandingkan ekspresi reguler dasar.
+psi -E digunakan untuk mengaktifkan ekspresi reguler yang diperluas agar pencocokan pola teks lebih fleksibel dibandingkan ekspresi reguler dasar yang digunakan secara default. GNU sed juga menerima opsi -r, tetapi opsi -E dapat digunakan pada Linux maupun macOS.
 
 **- '-f' (Script from a File):**
-Menambahkan dan menjalankan skrip perintah `sed` dari sebuah file (berguna untuk beberapa perintah atau proses yang kompleks).
+Opsi -f digunakan untuk menambahkan dan menjalankan skrip perintah sed dari sebuah file. Opsi ini berguna ketika menangani beberapa perintah sekaligus atau perintah yang kompleks, karena tanpa opsi ini skrip harus dituliskan langsung pada baris perintah.
 
 **- '-l' (Specify Line Length):**
-Menentukan panjang baris yang ditampilkan oleh perintah `l`.
+Opsi -l digunakan untuk menentukan batas panjang baris yang ditampilkan oleh perintah l, yaitu perintah yang mencetak baris termasuk karakter yang tidak dapat dicetak (*non-printable characters*). Opsi ini berguna untuk mengatur tampilan output saat menangani baris yang panjang.
 
 #### C. Mengedit File Secara Langsung (Edit Files In Place)
 Opsi `-i` memungkinkan perubahan langsung pada isi file tanpa harus menyimpan hasilnya secara terpisah. Jika opsi ini tidak digunakan, hasil pengolahan `sed` ditampilkan ke keluaran standar (*standard output*), sehingga hasil perlu dialihkan ke file lain untuk menyimpan perubahan.
