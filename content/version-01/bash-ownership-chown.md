@@ -54,6 +54,22 @@ chown -v kai file.txt
 changed ownership of 'file.txt' from root to kai
 ```
 
+###  code snipet 4 - Mengganti pemilik dan grup
+
+Mengganti pemilik sekaligus grup dalam satu perintah.
+
+```bash
+sudo chown kai:developers file.txt
+```
+
+###  code snipet 5 - Mengganti berdasarkan pemilik lama
+
+Hanya mengganti pemilik jika file saat ini dimiliki oleh root.
+
+```bash
+sudo chown --from=root kai file.txt
+```
+
 ## Security and Privacy
 
 Perintah chown memiliki peran dalam pengelolaan keamanan sistem karena memungkinkan administrator mengatur kepemilikan file dan direktori. Pengaturan ini berkaitan dengan pembatasan akses pengguna terhadap informasi yang tersimpan dalam sistem.
@@ -68,6 +84,15 @@ Perintah Bash chown merupakan utilitas yang digunakan untuk mengubah kepemilikan
 `chown` menyediakan beberapa opsi tambahan, seperti `-R` untuk perubahan secara rekursif, `-v` untuk menampilkan informasi proses, serta `-c` untuk menampilkan perubahan yang berhasil dilakukan.
 
 Penggunaan perintah ini membantu administrator mengelola kepemilikan file dan mengatur pengendalian akses dalam sistem.
+
+## Spesifications
+- Nama perintah: `chown`
+- Fungsi: Mengubah kepemilikan file dan direktori.
+- Sintaks: `chown [options] user[:group] file1 [file2 ...]`
+- Parameter utama: `options, group, file, dan user`
+- Jenis pengaturan: user ownership dan group ownership
+- Opsi yang dijelaskan: `-R`   dan `-V`
+- Lingkungan penggunaan: Sistem operasi Unix-like melalui terminal
 
 ## Compability
 
