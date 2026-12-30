@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T15:00:00+07:00
 title: Bash Variabels
-group: "3D"
+group: bash
 sorts: 54
 terms: "programing"
 owner: Inesa Aryani
