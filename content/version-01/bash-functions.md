@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T23:10:00+07:00
 title: Bash Function
-group: 3D
+group: bash
 sorts: 60
 terms: programing
 owner: Inesa Aryani
