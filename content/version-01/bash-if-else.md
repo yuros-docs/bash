@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T17:10:00+07:00
+date: 2026-12-29T17:10:00+07:00
 title: Bash If...Else
 group: 3D
 sorts: 57
