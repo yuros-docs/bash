@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 23:01:00 +0700
+date: 2026-12-28T23:01:00+07:00
 title: Bash Redirection
 group: Bash
 sorts: 7
