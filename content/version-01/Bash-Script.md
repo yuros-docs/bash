@@ -1,6 +1,6 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: Bash Scrip
+title: Bash Script
 group: bash
 sorts: 53
 terms: programing
