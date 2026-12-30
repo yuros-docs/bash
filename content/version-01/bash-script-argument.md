@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T22:40:00+07:00
 title: Bash Script Arguments
-group: 3D
+group: bash
 sorts: 61
 terms: programing
 owner: Inesa Aryani
