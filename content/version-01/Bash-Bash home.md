@@ -134,6 +134,5 @@ Tidak ada
 
 ---
 ## Reference
-- Haskell.org. (n.d.). Documentation. https://www.haskell.org/documentation/  
-
+- W3Schools. (n.d.). Bash tutorial. https://www.w3schools.com/bash/index.php  
 
