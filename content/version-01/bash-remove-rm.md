@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 15:13:00 +0700
+date: 2026-12-28T15:13:00+07:00
 title: Bash Remove (rm)
 group: Bash
 sorts: 1
