@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28
+date: 2026-12-29T09:00:00+07:00
 title: Bash Syntax
 group: 3D
-sorts: 1
+sorts: 52
 terms: programing
 owner: Inesa Aryani
 description: Panduan sintaks dasar Bash scripting, mencakup shebang, komentar, pencetakan output, variabel, input pengguna, dan status keluar
