@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T17:10:00+07:00
 title: Bash If...Else
-group: 3D
+group: bash
 sorts: 57
 terms: programing
 owner: Inesa Aryani
