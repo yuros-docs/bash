@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T10:46:52+07:00 |
-| **title** | Bash Exercise pada W3Schools (62 Topik, 193 Soal) |
-| **group** | Shell Scripting |
-| **sorts** | 1 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Penjelasan lengkap 193 soal Bash Exercise W3Schools dari 62 topik, mulai dari perintah dasar file, pengolahan teks, proses dan jaringan, sampai script, variabel, perulangan, fungsi, array, dan penjadwalan cron. |
+---
+date: 2026-12-29T10:46:52+07:00
+title: "Bash Exercise pada W3Schools (62 Topik, 193 Soal)"
+group: "Shell Scripting"
+sorts: 1
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Penjelasan lengkap 193 soal Bash Exercise W3Schools dari 62 topik, mulai dari perintah dasar file, pengolahan teks, proses dan jaringan, sampai script, variabel, perulangan, fungsi, array, dan penjadwalan cron."
+---
 
 ## General
 Bash Exercise adalah halaman latihan soal interaktif Bash di W3Schools yang berisi 193 soal yang dikelompokkan ke dalam 62 topik. Bentuk soalnya campuran pilihan ganda, drag-and-drop potongan perintah, dan isi titik-titik, jadi yang dilatih bukan cuma mengenali perintah yang benar, tetapi juga menyusun dan menulis sendiri bagian perintahnya. Materinya bergerak dari dasar seperti `ls`, `cd`, `pwd`, dan `echo`, naik ke pengolahan teks dengan `grep`, `awk`, dan `sed`, lalu ke proses, jaringan, izin file, dan akhirnya pemrograman Bash seperti variabel, kondisi, perulangan, fungsi, argumen script, array, string, heredoc, `trap`, dan `cron`. Di bawah ini penjelasan setiap soal dipertahankan lengkap per topik, sesuai urutan halamannya.
@@ -498,3 +498,4 @@ Berikut adalah tabel kompatibilitas Bash dan perintah-perintah pada halaman ini 
 
 ## Reference
 - W3Schools. (n.d.). *Bash Exercises*. https://www.w3schools.com/bash/bash_exercises.php
+- Free Software Foundation. (2024). *GNU Bash reference manual*. https://www.gnu.org/software/bash/manual/
