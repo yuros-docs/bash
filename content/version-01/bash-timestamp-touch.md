@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 17:28:00 +0700
+date: 2026-12-28T17:28:00+07:00
 title: Bash Timestamp (touch)
 group: Bash
 sorts: 2
