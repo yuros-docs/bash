@@ -82,6 +82,12 @@ Langkah 3
 bash --version | head -n 1
 ```
 
+Output (versi bisa berbeda, tergantung sistem):
+
+```text
+GNU bash, version 5.2.21(1)-release (x86_64-pc-linux-gnu)
+```
+
 ## Security and Privacy
 
 Jangan memasukkan kata sandi atau data pribadi ke editor online.
