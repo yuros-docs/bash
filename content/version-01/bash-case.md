@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T17:23:00+07:00
 title: Bash Case
 group: 3D
-sorts: 59
+sorts: 58
 terms: programing
 owner: Inesa Aryani
 description: A guide to multi-pattern case...esac branching in Bash scripting, complete with unique code examples, security notes, and a compatibility table.
