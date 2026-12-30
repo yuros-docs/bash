@@ -1,7 +1,7 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: Bash Scrip
-group: 3D
+group: bash
 sorts: 53
 terms: programing
 owner: Inesa Aryani
