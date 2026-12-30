@@ -1,9 +1,8 @@
-
 ---
 date: 2026-12-24T09:00:00+07:00
 title: Bash Scrip
 group: 3D
-sorts: 
+sorts: 53
 terms: programing
 owner: Inesa Aryani
 description: A guide to creating, setting permissions for, and executing Bash scripts, complete with customized code examples and a compatibility table
