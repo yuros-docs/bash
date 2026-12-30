@@ -1,10 +1,10 @@
 
 ---
 date: 2026-12-24T09:00:00+07:00
-title: Bash Scrip"
-group: "3D"
+title: Bash Scrip
+group: 3D
 sorts: 
-terms: "programing"
+terms: programing
 owner: Inesa Aryani
 description: A guide to creating, setting permissions for, and executing Bash scripts, complete with customized code examples and a compatibility table
 ---
@@ -74,13 +74,13 @@ Baris pertama #! (shebang) memberi tahu sistem operasi interpreter mana yang har
 ## Spesifications
 Bahasa/Shell: Bash (Bourne-Again SHell)
 
-Ekstensi File Umum: .sh
+Ekstensi File Umum: .`sh`
 
-Baris Pembuka (Shebang): #!/bin/bash
+Baris Pembuka (Shebang): `#!/bin/bash`
 
-Perintah Izin Eksekusi: chmod +x <nama_file>
+Perintah Izin Eksekusi: `chmod +x <nama_file>`
 
-Sintaks Penugasan Variabel: nama_variabel="nilai" (tanpa spasi di sekitar =)
+Sintaks Penugasan Variabel: `nama_variabel="nilai"` (tanpa spasi di sekitar =)
 
 ## Compability
 | Teknologi / Sistem | Kompatibilitas | Keterangan |
