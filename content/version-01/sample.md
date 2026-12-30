@@ -1,7 +1,7 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "title"
-group: ""
+group: "bash"
 sorts: 1
 terms: "programing"
 owner: your name
@@ -9,7 +9,6 @@ description: "content description"
 ---
 
 ## General
-Contain  general explanation
 
 ## Attribute
 Contain attribute of documentation
