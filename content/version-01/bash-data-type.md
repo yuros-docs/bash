@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-24T15:15:00+07:00
 title: bash data type
 group: 3D
-sorts: 
+sorts: 55
 terms: "programing"
 owner: Inesa Aryani
 description: A guide to data types in Bash scripting, covering strings, integers, indexed arrays, and associative arrays with unique code examples, scoping notes, and a compatibility table.
