@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T10:46:52+07:00 |
-| **title** | Bash Challenge pada W3Schools (45 Tantangan) |
-| **group** | Shell Scripting |
-| **sorts** | 2 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Penjelasan lengkap 45 tantangan Bash Challenge W3Schools, tempat menulis perintah dan script sendiri di editor untuk menyelesaikan tugas file, teks, arsip, izin, dan pemrograman Bash. |
+---
+date: 2026-12-29T10:46:52+07:00
+title: "Bash Challenge pada W3Schools (45 Tantangan)"
+group: "Shell Scripting"
+sorts: 2
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Penjelasan lengkap 45 tantangan Bash Challenge W3Schools, tempat menulis perintah dan script sendiri di editor untuk menyelesaikan tugas file, teks, arsip, izin, dan pemrograman Bash."
+---
 
 ## General
 Bash Challenge adalah halaman tantangan praktik Bash di W3Schools yang berisi 45 tantangan. Berbeda dengan exercise yang berbentuk pilihan ganda, drag-and-drop, dan isi titik-titik, di challenge kita menulis perintah atau script sendiri di editor, lalu sistem memeriksa apakah hasilnya sudah cocok. Jadi yang dilatih adalah menyusun penyelesaian sendiri sampai output-nya benar, bukan sekadar memilih jawaban. Tantangannya mulai dari `echo`, `ls`, `cd`, dan operasi file dasar, naik ke pipe, `grep`, `awk`, `sed`, arsip `tar`, izin file, lalu pemrograman Bash seperti variabel, kondisi, perulangan, fungsi, argumen script, `read`, exit code, array, string, heredoc, dan `trap`. Di bawah ini penjelasan setiap tantangan dipertahankan lengkap sesuai urutan halamannya.
@@ -168,3 +168,4 @@ Berikut adalah tabel kompatibilitas Bash dan perintah-perintah pada halaman ini 
 
 ## Reference
 - W3Schools. (n.d.). *Bash Challenges*. https://www.w3schools.com/bash/bash_challenges.php
+- Free Software Foundation. (2024). *GNU Bash reference manual*. https://www.gnu.org/software/bash/manual/
