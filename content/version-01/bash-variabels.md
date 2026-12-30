@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T15:00:00+07:00
 title: Bash Variabels
 group: "3D"
-sorts: 
+sorts: 54
 terms: "programing"
 owner: Inesa Aryani
 description: A guide to declaring, quoting, expanding default values, performing arithmetic, and managing read-only or unset variables in Bash."
