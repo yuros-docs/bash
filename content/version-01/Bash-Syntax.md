@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T09:00:00+07:00
 title: Bash Syntax
-group: 3D
+group: bash
 sorts: 52
 terms: programing
 owner: Inesa Aryani
