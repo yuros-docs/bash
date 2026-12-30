@@ -5,7 +5,7 @@ group: "bash"
 sorts: 6
 terms: "programing"
 owner: Yodit Semdanu Wibisono Khalif
-description: "A complete guide to using the cd command in Bash to move between directories, understand absolute and relative paths, and folder navigation shortcuts ."
+description: "Panduan lengkap penggunaan perintah `cd` di Bash untuk berpindah antar direktori, memahami jalur absolut dan relatif, serta pintasan navigasi folder."
 ---
 
 ## General
@@ -33,7 +33,7 @@ Berikut adalah atribut utama yang mendefinisikan dokumentasi perintah `cd`:
 
 Berikut adalah lima contoh potongan kode (*code snippet*) Bash sederhana yang berbeda untuk mempraktikkan berbagai cara navigasi menggunakan perintah `cd`:
 
-### code snipet 1
+### code snippet 1
 Berpindah ke direktori `/tmp` menggunakan jalur absolut dan memastikan lokasinya dengan `pwd`.
 
 ```bash
@@ -44,7 +44,7 @@ echo "Lokasi Anda sekarang:"
 pwd
 ```
 
-### code snipet 2
+### code snippet 2
 Kembali ke direktori *home* pengguna menggunakan perintah `cd` tanpa argumen atau dengan tanda `~`.
 
 ```bash
@@ -55,7 +55,7 @@ echo "Berhasil kembali ke direktori home:"
 pwd
 ```
 
-### code snipet 3
+### code snippet 3
 Naik satu tingkat ke direktori induk (*parent directory*) menggunakan `cd ..`.
 
 ```bash
@@ -66,7 +66,7 @@ cd ..
 echo "Setelah cd .. : $(pwd)"
 ```
 
-### code snipet 4
+### code snippet 4
 Berpindah ke direktori yang namanya mengandung spasi menggunakan tanda kutip ganda.
 
 ```bash
@@ -77,7 +77,7 @@ cd "Folder Latihan"
 echo "Sekarang berada di dalam: $(pwd)"
 ```
 
-### code snipet 5
+### code snippet 5
 Menggunakan operator `&&` bersama `cd` agar perintah berikutnya hanya dijalankan jika perpindahan folder berhasil.
 
 ```bash
