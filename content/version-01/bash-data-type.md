@@ -1,7 +1,7 @@
 ---
 date: 2026-12-24T15:15:00+07:00
 title: bash data type
-group: 3D
+group: bash
 sorts: 55
 terms: "programing"
 owner: Inesa Aryani
