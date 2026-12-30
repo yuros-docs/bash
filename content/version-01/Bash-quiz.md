@@ -1,12 +1,12 @@
-| Keterangan | Isi |
-| :--- | :--- |
-| **date** | 2026-12-29T10:46:52+07:00 |
-| **title** | Bash Quiz pada W3Schools (25 Soal) |
-| **group** | Shell Scripting |
-| **sorts** | 3 |
-| **terms** | programing |
-| **owner** | Ahmad Aby Prasetyo |
-| **description** | Penjelasan lengkap 25 soal Bash Quiz W3Schools yang mencampur perintah dasar Bash, pengolahan teks, proses, arsip, izin file, alias, dan penjadwalan. |
+---
+date: 2026-12-29T10:46:52+07:00
+title: "Bash Quiz pada W3Schools (25 Soal)"
+group: "Shell Scripting"
+sorts: 3
+terms: "programing"
+owner: Ahmad Aby Prasetyo
+description: "Penjelasan lengkap 25 soal Bash Quiz W3Schools yang mencampur perintah dasar Bash, pengolahan teks, proses, arsip, izin file, alias, dan penjadwalan."
+---
 
 ## General
 Bash Quiz adalah kuis pilihan ganda Bash di W3Schools yang berisi 25 soal campuran dari semua topik, tanpa batas waktu. Isinya menguji perintah yang paling sering dipakai sehari-hari, seperti `cd`, `ls`, `pwd`, `mkdir`, `cat`, `cp`, dan `rm`, lalu naik ke `chmod`, `grep`, `wget`, `tail`, `head`, `ps`, `kill`, `man`, `zip`, `unzip`, `tar`, `du`, `uptime`, `alias`, `chown`, dan `cron`. Kuis ini enak dikerjakan setelah exercise beres, buat mengecek bagian mana yang sudah nempel dan mana yang masih bolong. Di bawah ini penjelasan setiap soal dipertahankan lengkap sesuai urutan kuisnya.
@@ -145,3 +145,4 @@ Berikut adalah tabel kompatibilitas Bash dan perintah-perintah pada halaman ini 
 
 ## Reference
 - W3Schools. (n.d.). *Bash Quiz*. https://www.w3schools.com/bash/bash_quiz.php
+- Free Software Foundation. (2024). *GNU Bash reference manual*. https://www.gnu.org/software/bash/manual/
