@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T23:10:00+07:00
 title: Bash Function
 group: 3D
 sorts: 60
