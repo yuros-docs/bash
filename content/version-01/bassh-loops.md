@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T21:04:00+07:00
 title: Bash Loops
-group: 3D
+group: bash
 sorts: 59
 terms: programing
 owner: Inesa Aryani
