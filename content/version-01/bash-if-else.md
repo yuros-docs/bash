@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-24T17:10:00+07:00
 title: Bash If...Else
 group: 3D
-sorts: 58
+sorts: 57
 terms: programing
 owner: Inesa Aryani
-description: description: A guide to conditional branching with if, elif, else, and nested statements in Bash scripting, complete with unique code examples, security notes, and a compatibility table
+description: A guide to conditional branching with if, elif, else, and nested statements in Bash scripting, complete with unique code examples, security notes, and a compatibility table
 ---
 
 ## General
