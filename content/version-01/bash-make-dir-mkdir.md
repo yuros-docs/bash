@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 17:46:00 +0700
+date: 2026-12-28T17:46:00+07:00
 title: Bash Make Dir (mkdir)
 group: Bash
 sorts: 3
@@ -47,6 +47,13 @@ mkdir: created directory 'new_directory'
 Bikin folder sambil langsung set izin aksesnya pakai `-m`:
 ```bash
 [user@localhost] $ mkdir -m 755 new_directory
+```
+
+### code snipet 5
+Membuat direktori baru beserta pesan konfirmasi di terminal menggunakan opsi `-v`:
+```bash
+[user@localhost] $ mkdir -v proyek-baru
+mkdir: created directory 'proyek-baru'
 ```
 
 ## Security and Privacy
